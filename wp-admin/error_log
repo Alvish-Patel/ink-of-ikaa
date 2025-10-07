@@ -1,0 +1,17 @@
+[05-Oct-2025 18:50:15 UTC] PHP Parse error:  Unmatched '}' in /home/scgvs862k7qu/public_html/wp-content/themes/inspiry-candor-child/functions.php on line 128
+[05-Oct-2025 18:51:03 UTC] PHP Parse error:  Unmatched '}' in /home/scgvs862k7qu/public_html/wp-content/themes/inspiry-candor-child/functions.php on line 128
+[06-Oct-2025 03:52:10 UTC] PHP Warning:  Undefined array key 101 in /home/scgvs862k7qu/public_html/wp-content/plugins/hide-admin-menu/menu-list.php on line 49
+[06-Oct-2025 03:52:10 UTC] PHP Warning:  Trying to access array offset on null in /home/scgvs862k7qu/public_html/wp-content/plugins/hide-admin-menu/menu-list.php on line 49
+[06-Oct-2025 13:53:16 UTC] PHP Fatal error:  Uncaught TypeError: call_user_func_array(): Argument #1 ($callback) must be a valid callback, function "hide_unapprove_and_approved_everywhere" not found or invalid function name in /home/scgvs862k7qu/public_html/wp-includes/class-wp-hook.php:324
+Stack trace:
+#0 /home/scgvs862k7qu/public_html/wp-includes/class-wp-hook.php(348): WP_Hook->apply_filters()
+#1 /home/scgvs862k7qu/public_html/wp-includes/plugin.php(517): WP_Hook->do_action()
+#2 /home/scgvs862k7qu/public_html/wp-admin/admin-header.php(168): do_action()
+#3 /home/scgvs862k7qu/public_html/wp-admin/theme-editor.php(152): require_once('/home/scgvs862k...')
+#4 {main}
+  thrown in /home/scgvs862k7qu/public_html/wp-includes/class-wp-hook.php on line 324
+[06-Oct-2025 14:01:04 UTC] PHP Fatal error:  Cannot redeclare my_custom_template_for_posts() (previously declared in /home/scgvs862k7qu/public_html/wp-content/plugins/code-snippets/php/snippet-ops.php(595) : eval()'d code:1) in /home/scgvs862k7qu/public_html/wp-content/themes/inspiry-candor-child/functions.php on line 170
+[06-Oct-2025 14:01:26 UTC] PHP Fatal error:  Cannot redeclare my_custom_template_for_posts() (previously declared in /home/scgvs862k7qu/public_html/wp-content/plugins/code-snippets/php/snippet-ops.php(595) : eval()'d code:1) in /home/scgvs862k7qu/public_html/wp-content/themes/inspiry-candor-child/functions.php on line 170
+[06-Oct-2025 14:02:56 UTC] PHP Fatal error:  Cannot redeclare my_custom_template_for_posts() (previously declared in /home/scgvs862k7qu/public_html/wp-content/plugins/code-snippets/php/snippet-ops.php(595) : eval()'d code:1) in /home/scgvs862k7qu/public_html/wp-content/themes/inspiry-candor-child/functions.php on line 171
+[06-Oct-2025 15:44:41 UTC] PHP Warning:  foreach() argument must be of type array|object, int given in /home/scgvs862k7qu/public_html/wp-content/plugins/all-in-one-wp-migration/uninstall.php on line 39
+[06-Oct-2025 15:45:20 UTC] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 73728 bytes) in /home/scgvs862k7qu/public_html/wp-content/plugins/wp-file-manager/classes/files-backup.php on line 23

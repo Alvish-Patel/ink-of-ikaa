@@ -1,0 +1,230 @@
+/**
+ * Theme Name:     Inspiry Candor Child
+ * Author:         Inspiry Themes
+ * Template:       inspiry-candor
+ * Text Domain:	   inspiry-candor-child
+ * Description:    A WordPress blog theme.
+ */
+
+
+/* Container for Like + Comment buttons in listing */
+.custom-post-actions-listing {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  z-index: 10;
+  display: flex;
+  gap: 8px;
+  align-items: center; /* dono button vertically align ho jayenge */
+}
+
+/* Style for comment button */
+.custom-comment-btn {
+  background: rgba(255,255,255,0.9);
+  border: 1px solid #ccc;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  display: flex;
+  align-items: center;  /* icon/text vertical center */
+  justify-content: center;
+  height: 32px;         /* same height */
+  box-sizing: border-box;
+}
+
+.custom-comment-btn:hover {
+  background-color: #f0f0f0;
+}
+
+/* Like button (WP ULike) same style as comment */
+.custom-post-actions-listing .wp_ulike_general_class {
+  background: rgba(255,255,255,0.9);
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 4px 8px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  margin: 0;
+  transition: background-color 0.2s ease;
+}
+
+.custom-post-actions-listing .wp_ulike_general_class:hover {
+  background-color: #f0f0f0;
+}
+
+/* ========================================
+   RESPONSIVE HEADER STYLES
+   ======================================== */
+
+/* Desktop Header - Show only on desktop/laptop */
+.desktop-header {
+  display: block;
+}
+
+/* Mobile/Tablet Header - Hide on desktop */
+.mobile-tablet-header {
+  display: none;
+}
+
+/* Mobile/Tablet Header Styles */
+.mobile-tablet-header {
+  background: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 10px 15px;
+  position: relative;
+  z-index: 1000;
+}
+
+.mobile-header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 100%;
+}
+
+.mobile-logo {
+  flex-shrink: 0;
+  margin-right: 10px;
+}
+
+.mobile-logo img {
+  max-height: 40px;
+  width: auto;
+}
+
+.mobile-title {
+  flex-grow: 1;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  margin: 0 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mobile-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.mobile-search-toggle,
+.mobile-menu-toggle {
+  color: #333;
+  font-size: 18px;
+  text-decoration: none;
+  padding: 5px;
+  transition: color 0.3s ease;
+}
+
+.mobile-search-toggle:hover,
+.mobile-menu-toggle:hover {
+  color: #007cba;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  /* Hide desktop header on tablet and mobile */
+  .desktop-header {
+    display: none;
+  }
+  
+  /* Show mobile/tablet header */
+  .mobile-tablet-header {
+    display: block;
+  }
+  
+  /* Hide the main header on mobile/tablet */
+  .site-header {
+    display: none;
+  }
+}
+
+@media (min-width: 1025px) {
+  /* Show desktop header on desktop */
+  .desktop-header {
+    display: block;
+  }
+  
+  /* Hide mobile/tablet header on desktop */
+  .mobile-tablet-header {
+    display: none;
+  }
+  
+  /* Show the main header on desktop */
+  .site-header {
+    display: block;
+  }
+}
+
+/* Additional mobile optimizations */
+@media (max-width: 768px) {
+  .mobile-header-content {
+    padding: 0 5px;
+  }
+  
+  .mobile-title {
+    font-size: 16px;
+    margin: 0 5px;
+  }
+  
+  .mobile-icons {
+    gap: 10px;
+  }
+  
+  .mobile-search-toggle,
+  .mobile-menu-toggle {
+    font-size: 16px;
+  }
+}
+
+
+
+
+
+
+
+
+/* Zoom effect always when wrapper is hovered */
+.post-thumbnail-wrapper {
+  position: relative;
+  overflow: hidden; /* extra image zoom bahar na nikle */
+}
+
+.post-thumbnail-wrapper img {
+  transition: transform 0.6s ease; 
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.post-thumbnail-wrapper:hover img {
+  transform: scale(1.1); /* Zoom in */
+}
+
+/* Make sure buttons do not block the hover */
+.post-thumbnail-wrapper .custom-post-actions-listing {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  z-index: 20;
+  pointer-events: none;   /* buttons parent hover block na kare */
+}
+
+.post-thumbnail-wrapper .custom-post-actions-listing * {
+  pointer-events: auto;   /* sirf buttons clickable rahe */
+}
+
+/* Hide only the top menu tabs bar */
+body.toplevel_page_vxcf_leads h2.nav-tab-wrapper {
+    display: none !important;
+}
+
+

@@ -1,0 +1,155 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Project-Id-Version: Candor Pack\n"
+"POT-Creation-Date: 2019-09-02 19:00+0500\n"
+"PO-Revision-Date: 2019-04-22 18:45+0500\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.2.3\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: candor-pack.php\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#: candor-pack.php:89
+msgid "Share"
+msgstr ""
+
+#: candor-pack.php:129 social-networks.php:135
+msgid "Facebook URL"
+msgstr ""
+
+#: candor-pack.php:130 social-networks.php:146
+msgid "Twitter URL"
+msgstr ""
+
+#: candor-pack.php:131 social-networks.php:157
+msgid "LinkedIn URL"
+msgstr ""
+
+#: candor-pack.php:132 social-networks.php:168
+msgid "Instagram URL"
+msgstr ""
+
+#: candor-pack.php:133 social-networks.php:190
+msgid "Skype Username"
+msgstr ""
+
+#: candor-pack.php:134
+msgid "Youtube URL"
+msgstr ""
+
+#: candor-pack.php:135 social-networks.php:201
+msgid "Pinterest URL"
+msgstr ""
+
+#: candor-pack.php:479
+msgid "Type your Keyword"
+msgstr ""
+
+#: candor-pack.php:480
+msgid "Search for:"
+msgstr ""
+
+#: social-networks.php:121
+msgid "Social Icons"
+msgstr ""
+
+#: social-networks.php:125
+msgid "Show"
+msgstr ""
+
+#: social-networks.php:126
+msgid "Hide"
+msgstr ""
+
+#: social-networks.php:179
+msgid "YouTube URL"
+msgstr ""
+
+#: social-networks.php:212
+msgid "RSS URL"
+msgstr ""
+
+#: widgets/author_profile_widget.php:12
+msgid "Candor - Author Profile"
+msgstr ""
+
+#: widgets/author_profile_widget.php:13
+msgid ""
+"This widget displays gravatar photo, name, bio and social icons for selected "
+"author."
+msgstr ""
+
+#: widgets/author_profile_widget.php:24
+msgid "Select User"
+msgstr ""
+
+#: widgets/author_profile_widget.php:117
+msgid "Widget is not properly configured!"
+msgstr ""
+
+#: widgets/recent_posts_widget.php:7
+msgid "This widget displays recent posts."
+msgstr ""
+
+#: widgets/recent_posts_widget.php:8
+msgid "Candor - Recent Posts"
+msgstr ""
+
+#: widgets/recent_posts_widget.php:14
+msgid "Recent Posts"
+msgstr ""
+
+#: widgets/recent_posts_widget.php:84 widgets/top_posts_widget.php:97
+msgid "Title:"
+msgstr ""
+
+#: widgets/recent_posts_widget.php:88 widgets/top_posts_widget.php:101
+msgid "Number of items to show:"
+msgstr ""
+
+#: widgets/top_posts_widget.php:9
+msgid "This widget displays posts with respect to number of comments."
+msgstr ""
+
+#: widgets/top_posts_widget.php:11
+msgid "Candor - Top Posts"
+msgstr ""
+
+#: widgets/top_posts_widget.php:69
+msgid "Continue Reading"
+msgstr ""
+
+#. Plugin Name of the plugin/theme
+msgid "Candor Pack"
+msgstr ""
+
+#. Plugin URI of the plugin/theme
+msgid ""
+"https://themeforest.net/item/candor-responsive-wordpress-blog-theme/16227135"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"Provides widgets, shortcodes and other plugin territory functionality for "
+"candor theme."
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "Inspiry Themes"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://inspirythemes.com"
+msgstr ""

@@ -1,0 +1,49 @@
+
+---Downloaded files---
+The import files for: Candor Demo Content Import were successfully downloaded!
+Initial max execution time = 120
+Files info:
+Site URL = http://localhost/ikaa
+Data file = /Applications/XAMPP/xamppfiles/htdocs/ikaa/wp-content/themes/inspiry-candor/inc/demo-import/import-files/demo-content.xml
+Widget file = /Applications/XAMPP/xamppfiles/htdocs/ikaa/wp-content/themes/inspiry-candor/inc/demo-import/import-files/widgets.wie
+Customizer file = /Applications/XAMPP/xamppfiles/htdocs/ikaa/wp-content/themes/inspiry-candor/inc/demo-import/import-files/customizer.dat
+Redux files:
+not defined!
+
+---Importing widgets---
+Default Sidebar : 
+
+Search - No Title - Imported
+Candor - Recent Posts - Recent Posts - Imported
+Categories - No Title - Imported
+
+Post Sidebar : 
+
+Candor - Author Profile - No Title - Imported
+Candor - Recent Posts - Recent Posts - Imported
+Candor - Top Posts - Top Posts - Imported
+
+Page Sidebar : 
+
+Candor - Top Posts - Top Posts - Imported
+Candor - Recent Posts - Recent Posts - Imported
+
+Slidable Sidebar : 
+
+Candor - Author Profile - No Title - Imported
+Candor - Top Posts - Top Posts - Imported
+Quick and Easy Tweets - Recent Tweets - Imported
+Categories - Categories - Imported
+Tag Cloud - Tags - Imported
+
+Instagram Feed : 
+
+null-instagram-feed - FROM INSTAGRAM - Site does not support widget
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+
